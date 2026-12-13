@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#06070d" />
+  <meta name="description" content="Keshav Mishra — Computer Science undergraduate building data-driven products, machine learning models and immersive full-stack web experiences." />
+  <meta name="author" content="Keshav Mishra" />
+  <meta name="color-scheme" content="dark" />
+  <title>Keshav Mishra — Data &amp; Full-Stack Developer</title>
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Keshav Mishra — Data &amp; Full-Stack Developer" />
+  <meta property="og:description" content="Data Science, machine learning and full-stack web development. Explore selected work and get in touch." />
+  <meta property="og:image" content="https://kkmportfolio.vercel.app/assets/portrait/keshav.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="ti-react" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="1.8" fill="currentColor"/>
+        <g fill="none" stroke="currentColor" stroke-width="1.3">
+          <ellipse cx="12" cy="12" rx="10" ry="4.2"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"/>
+        </g>
+      </symbol>
+      <symbol id="ti-html" viewBox="0 0 24 24">
+        <path d="M4.5 3h15l-1.35 14.5L12 20.5l-6.15-3L4.5 3Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <text x="12" y="14.8" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="7.5" font-weight="700" fill="currentColor">5</text>
+      </symbol>
+      <symbol id="ti-css" viewBox="0 0 24 24">
+        <path d="M4.5 3h15l-1.35 14.5L12 20.5l-6.15-3L4.5 3Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <text x="12" y="14.8" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="7.5" font-weight="700" fill="currentColor">3</text>
+      </symbol>
+      <symbol id="ti-js" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="3.5" fill="currentColor"/>
+        <text x="12" y="15.8" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="7.5" font-weight="700" fill="#11131c">JS</text>
+      </symbol>
+      <symbol id="ti-node" viewBox="0 0 24 24">
+        <path d="M12 2.6 20 7.2v9.6L12 21.4 4 16.8V7.2l8-4.6Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <text x="12" y="14.8" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="5.6" font-weight="700" fill="currentColor">JS</text>
+      </symbol>
+      <symbol id="ti-mongo" viewBox="0 0 24 24">
+        <path d="M12 2c2.7 3.4 4.7 5.9 4.7 9.3a4.7 4.7 0 0 1-9.4 0C7.3 7.9 9.3 5.4 12 2Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M12 6.5v14" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="ti-python" viewBox="0 0 24 24">
+        <path fill="#3776AB" d="M12.1 2h3.1A3.8 3.8 0 0 1 19 5.8v3.5a3.6 3.6 0 0 1-3.6 3.6h-4.3a2.6 2.6 0 0 0-2.6 2.6V18H7.2A3.2 3.2 0 0 1 4 14.8V9.4A4.4 4.4 0 0 1 8.4 5h3.7V2Z"/>
+        <path fill="#FFD43B" d="M11.9 22H8.8A3.8 3.8 0 0 1 5 18.2v-3.5a3.6 3.6 0 0 1 3.6-3.6h4.3a2.6 2.6 0 0 0 2.6-2.6V6h1.3A3.2 3.2 0 0 1 20 9.2v5.4a4.4 4.4 0 0 1-4.4 4.4h-3.7V22Z"/>
+        <circle cx="9.3" cy="5.1" r="1" fill="#fff"/>
+        <circle cx="14.7" cy="18.9" r="1" fill="#fff"/>
+      </symbol>
+      <symbol id="ti-mysql" viewBox="0 0 24 24">
+        <ellipse cx="12" cy="5.6" rx="7.5" ry="2.9" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M4.5 5.6v6.1c0 1.6 3.36 2.9 7.5 2.9s7.5-1.3 7.5-2.9V5.6" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M4.5 11.7v6.1c0 1.6 3.36 2.9 7.5 2.9s7.5-1.3 7.5-2.9v-6.1" fill="none" stroke="currentColor" stroke-width="1.4"/>
+      </symbol>
+      <symbol id="ti-java" viewBox="0 0 24 24">
+        <path d="M7 15.5h10l-1 4a2 2 0 0 1-2 1.5H10a2 2 0 0 1-2-1.5l-1-4Z" fill="currentColor"/>
+        <path d="M7.8 15.2a4.2 4.2 0 0 1 8.4 0" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M9.2 4.2c1.4 1.8-1.2 3 0 4.8M12 2.2c1.4 1.8-1.2 3 0 4.8M14.8 4.2c1.4 1.8-1.2 3 0 4.8" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="ti-php" viewBox="0 0 24 24">
+        <ellipse cx="12" cy="12" rx="9.2" ry="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text x="12" y="14.8" text-anchor="middle" font-family="Space Grotesk, Arial, sans-serif" font-size="5.4" font-weight="700" fill="currentColor">php</text>
+      </symbol>
+      <symbol id="ti-git" viewBox="0 0 24 24">
+        <circle cx="6.2" cy="5.8" r="2.2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="6.2" cy="18.2" r="2.2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="17.8" cy="8" r="2.2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M6.2 8v7.8M17.8 10.2v.8a4 4 0 0 1-4 4H8.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="ti-vercel" viewBox="0 0 24 24">
+        <path d="M12 4 21.5 20h-19L12 4Z" fill="currentColor"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__mark">KM<span>.</span></div>
+      <div class="loader__bar"><i id="loaderBar"></i></div>
+      <div class="loader__meta">
+        <span>Keshav Mishra — Portfolio</span>
+        <span id="loaderPct">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg__grid"></div>
+    <canvas id="stars"></canvas>
+    <div class="aurora aurora--1"></div>
+    <div class="aurora aurora--2"></div>
+    <div class="aurora aurora--3"></div>
+    <div class="bg__noise"></div>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__ring"></span>
+    <span class="cursor__dot"></span>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><i id="scrollBar"></i></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Keshav Mishra — back to top">
+        <span class="brand__mark">KM</span>
+        <span class="brand__text">
+          <strong>Keshav Mishra</strong>
+          <small>Data &amp; Full-Stack</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#about" data-nav>About</a></li>
+          <li><a href="#work" data-nav>Work</a></li>
+          <li><a href="#experience" data-nav>Experience</a></li>
+          <li><a href="#skills" data-nav>Skills</a></li>
+          <li><a href="#credentials" data-nav>Credentials</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--ghost btn--sm header__resume" href="assets/Keshav_Mishra_Resume.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+          Resume
+        </a>
+        <a class="btn btn--primary btn--sm header__contact" href="#contact">Let's talk</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <nav aria-label="Mobile">
+        <ul>
+          <li><a href="#about">About <span>01</span></a></li>
+          <li><a href="#work">Work <span>02</span></a></li>
+          <li><a href="#experience">Experience <span>03</span></a></li>
+          <li><a href="#skills">Skills <span>04</span></a></li>
+          <li><a href="#credentials">Credentials <span>05</span></a></li>
+          <li><a href="#contact">Contact <span>06</span></a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu__foot">
+        <a href="mailto:keshavmishradeoghar2021@gmail.com">keshavmishradeoghar2021@gmail.com</a>
+        <div class="mobile-menu__socials">
+          <a href="https://www.linkedin.com/in/keshav-mishra-003666340" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/KeshavMishra45" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="assets/Keshav_Mishra_Resume.pdf" download>Resume</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="hero__badge" data-reveal>
+            <span class="pulse"></span>
+            Open to work
+            <span class="hero__badge-sep"></span>
+            <span class="mono">Full-time roles</span>
+          </p>
+
+          <p class="hero__name" data-reveal style="--d:.05s">Hello, I'm <strong>Keshav Mishra</strong></p>
+
+          <h1 class="hero__title" id="heroTitle">
+            <span class="hero__line" data-reveal style="--d:.1s">Crafting</span>
+            <span class="hero__line" data-reveal style="--d:.16s"><em>data-driven</em> products</span>
+            <span class="hero__line" data-reveal style="--d:.22s">&amp; <span class="grad">immersive</span> web&nbsp;experiences.</span>
+          </h1>
+
+          <p class="hero__roles" data-reveal style="--d:.28s">
+            <span class="hero__roles-label">Focus</span>
+            <span class="typewriter" id="typewriter">Full-Stack Developer</span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero__summary" data-reveal style="--d:.32s">
+            Computer Science undergraduate (CGPA 8.66) working across data science, machine learning
+            and full-stack web development. I ship end-to-end products — from predictive models and
+            dashboards to fast, animated interfaces. I'm seeking a full-time role in an organisation
+            where I can contribute and grow.
+          </p>
+
+          <div class="hero__actions" data-reveal style="--d:.38s">
+            <a class="btn btn--primary magnetic" href="#work">
+              Explore my work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost magnetic" href="assets/Keshav_Mishra_Resume.pdf" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+              Resume
+            </a>
+          </div>
+
+          <ul class="hero__socials" data-reveal style="--d:.44s">
+            <li>
+              <a href="https://www.linkedin.com/in/keshav-mishra-003666340" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S.02 4.88.02 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.3 8.34h4.4V24H.3V8.34Zm8.12 0h4.22v2.13h.06c.59-1.1 2.02-2.26 4.12-2.26 4.4 0 5.2 2.9 5.2 6.67V24h-4.4v-7.66c0-1.83-.04-4.19-2.56-4.19-2.55 0-2.94 1.99-2.94 4.05V24H8.42V8.34Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/KeshavMishra45" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.9 5.33.9 11.6c0 4.9 3.17 9.06 7.57 10.53.55.1.75-.24.75-.53 0-.26-.01-1.12-.02-2.03-3.08.67-3.73-1.32-3.73-1.32-.5-1.28-1.22-1.63-1.22-1.63-.99-.68.08-.66.08-.66 1.1.08 1.68 1.14 1.68 1.14.97 1.66 2.55 1.18 3.18.9.1-.7.38-1.18.68-1.45-2.46-.28-5.04-1.23-5.04-5.49 0-1.21.43-2.2 1.14-2.98-.12-.28-.5-1.4.11-2.92 0 0 .95-.3 3.12 1.14a10.7 10.7 0 0 1 5.68 0c2.17-1.44 3.12-1.14 3.12-1.14.61 1.52.24 2.64.12 2.92.71.78 1.13 1.77 1.13 2.98 0 4.28-2.59 5.2-5.06 5.47.39.34.73 1.02.73 2.06 0 1.49-.01 2.69-.01 3.06 0 .29.2.64.76.53a10.74 10.74 0 0 0 7.56-10.52C23.1 5.33 18.27.5 12 .5Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/keshav_mishra_10" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:keshavmishradeoghar2021@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+              </a>
+            </li>
+            <li class="hero__socials-line" aria-hidden="true"></li>
+            <li class="hero__location"><span class="dot"></span> Bhubaneswar, India</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" data-reveal style="--d:.2s">
+          <div class="portrait" data-tilt data-tilt-max="7">
+            <div class="portrait__glow"></div>
+            <div class="portrait__ring"></div>
+            <figure class="portrait__frame">
+              <img src="assets/portrait/keshav.webp" alt="Portrait of Keshav Mishra" width="1024" height="1024" fetchpriority="high" />
+              <div class="portrait__shade"></div>
+              <div class="portrait__scan" aria-hidden="true"></div>
+            </figure>
+
+            <div class="portrait__caption">
+              <span class="portrait__caption-dot"></span>
+              <span><strong>Keshav Mishra</strong><small>Open to work · Full-time roles</small></span>
+            </div>
+
+            <div class="float-chip float-chip--1" style="--brand: #3776AB" aria-hidden="true">
+              <span class="float-chip__icon"><svg viewBox="0 0 24 24"><use href="#ti-python"></use></svg></span>Python
+            </div>
+            <div class="float-chip float-chip--2" style="--brand: #61DAFB" aria-hidden="true">
+              <span class="float-chip__icon"><svg viewBox="0 0 24 24"><use href="#ti-react"></use></svg></span>React
+            </div>
+            <div class="float-chip float-chip--3" style="--brand: #68A063" aria-hidden="true">
+              <span class="float-chip__icon"><svg viewBox="0 0 24 24"><use href="#ti-node"></use></svg></span>Node.js
+            </div>
+            <div class="float-chip float-chip--4" style="--brand: #47A248" aria-hidden="true">
+              <span class="float-chip__icon"><svg viewBox="0 0 24 24"><use href="#ti-mongo"></use></svg></span>MongoDB
+            </div>
+
+            <div class="portrait__badge" aria-hidden="true">
+              <span class="portrait__badge-label">CGPA</span>
+              <span class="portrait__badge-value">8.66</span>
+              <span class="portrait__badge-sub">/ 10.0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero__bottom">
+          <a class="scroll-cue" href="#about" aria-label="Scroll to about section">
+            <span class="scroll-cue__mouse"><i></i></span>
+            <span>Scroll to explore</span>
+          </a>
+          <div class="hero__ticker" aria-hidden="true">
+            <div class="hero__ticker-track">
+              <span class="ticker-tech" style="--brand: #61DAFB"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-react"></use></svg>React</span><i>✳</i>
+              <span class="ticker-tech" style="--brand: #68A063"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-node"></use></svg>Node.js</span><i>✳</i>
+              <span class="ticker-tech" style="--brand: #47A248"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-mongo"></use></svg>MongoDB</span><i>✳</i>
+              <span class="ticker-tech" style="--brand: #3776AB"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-python"></use></svg>Python</span><i>✳</i>
+              <span class="ticker-tech" style="--brand: #00758F"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-mysql"></use></svg>MySQL</span><i>✳</i>
+              <span class="ticker-tech" style="--brand: #F05032"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-git"></use></svg>Git</span><i>✳</i>
+              <span class="ticker-tech" style="--brand: #61DAFB"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-react"></use></svg>React</span><i>✳</i>
+              <span class="ticker-tech" style="--brand: #68A063"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-node"></use></svg>Node.js</span><i>✳</i>
+              <span class="ticker-tech" style="--brand: #47A248"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-mongo"></use></svg>MongoDB</span><i>✳</i>
+              <span class="ticker-tech" style="--brand: #3776AB"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-python"></use></svg>Python</span><i>✳</i>
+              <span class="ticker-tech" style="--brand: #00758F"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-mysql"></use></svg>MySQL</span><i>✳</i>
+              <span class="ticker-tech" style="--brand: #F05032"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-git"></use></svg>Git</span><i>✳</i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="tech-item" style="--brand: #61DAFB"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-react"></use></svg></span>React</span>
+        <span class="tech-item" style="--brand: #E34F26"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-html"></use></svg></span>HTML5</span>
+        <span class="tech-item" style="--brand: #2965F1"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-css"></use></svg></span>CSS3</span>
+        <span class="tech-item" style="--brand: #F7DF1E"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-js"></use></svg></span>JavaScript</span>
+        <span class="tech-item" style="--brand: #68A063"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-node"></use></svg></span>Node.js</span>
+        <span class="tech-item" style="--brand: #47A248"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-mongo"></use></svg></span>MongoDB</span>
+        <span class="tech-item" style="--brand: #3776AB"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-python"></use></svg></span>Python</span>
+        <span class="tech-item" style="--brand: #00A9CE"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-mysql"></use></svg></span>MySQL</span>
+        <span class="tech-item" style="--brand: #F89820"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-java"></use></svg></span>Java</span>
+        <span class="tech-item" style="--brand: #8892D6"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-php"></use></svg></span>PHP</span>
+        <span class="tech-item" style="--brand: #F05032"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-git"></use></svg></span>Git</span>
+        <span class="tech-item" style="--brand: #FFFFFF"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-vercel"></use></svg></span>Vercel</span>
+        <span class="tech-item" style="--brand: #61DAFB"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-react"></use></svg></span>React</span>
+        <span class="tech-item" style="--brand: #E34F26"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-html"></use></svg></span>HTML5</span>
+        <span class="tech-item" style="--brand: #2965F1"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-css"></use></svg></span>CSS3</span>
+        <span class="tech-item" style="--brand: #F7DF1E"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-js"></use></svg></span>JavaScript</span>
+        <span class="tech-item" style="--brand: #68A063"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-node"></use></svg></span>Node.js</span>
+        <span class="tech-item" style="--brand: #47A248"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-mongo"></use></svg></span>MongoDB</span>
+        <span class="tech-item" style="--brand: #3776AB"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-python"></use></svg></span>Python</span>
+        <span class="tech-item" style="--brand: #00A9CE"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-mysql"></use></svg></span>MySQL</span>
+        <span class="tech-item" style="--brand: #F89820"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-java"></use></svg></span>Java</span>
+        <span class="tech-item" style="--brand: #8892D6"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-php"></use></svg></span>PHP</span>
+        <span class="tech-item" style="--brand: #F05032"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-git"></use></svg></span>Git</span>
+        <span class="tech-item" style="--brand: #FFFFFF"><span class="tech-item__icon"><svg viewBox="0 0 24 24"><use href="#ti-vercel"></use></svg></span>Vercel</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal><span>01</span> About</p>
+          <div class="section-head__row">
+            <h2 class="section-title" id="aboutTitle" data-reveal>A curious engineer who ships <em>end-to-end</em>.</h2>
+            <p class="section-sub" data-reveal style="--d:.08s">
+              Equal parts data and interface — I like problems that need both a model and a
+              thoughtful product around it.
+            </p>
+          </div>
+        </header>
+
+        <div class="about">
+          <div class="about__copy">
+            <p data-reveal>
+              I'm a Computer Science undergraduate at <strong>Gandhi Engineering College</strong>
+              (B.Tech CSE, since September 2023) with a CGPA of <strong>8.66</strong>. My foundation
+              is in algorithms, databases and operating systems, and I enjoy pairing clean
+              engineering with practical problem solving.
+            </p>
+            <p data-reveal style="--d:.06s">
+              Recently I've trained ML models that reach <strong>85%+ accuracy</strong> on datasets
+              of 5,000+ records, cut manual reporting by <strong>50%</strong> with BI dashboards,
+              and improved database performance by up to <strong>40%</strong>. On the web side I
+              build React interfaces backed by Node.js and MongoDB — responsive, fast and animated.
+            </p>
+            <p data-reveal style="--d:.12s">
+              Outside of coursework you'll find me solving DSA problems, tuning side projects, or
+              turning a rough idea into a deployed product.
+            </p>
+            <div class="about__sign" data-reveal style="--d:.16s">
+              <span class="about__sign-name">Keshav Mishra</span>
+              <span class="about__sign-meta">Full-stack &amp; data science · Deoghar → Bhubaneswar</span>
+            </div>
+          </div>
+
+          <div class="focus">
+            <article class="focus__card" data-reveal data-tilt data-tilt-max="4">
+              <span class="focus__index">01</span>
+              <div class="focus__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8"/></svg>
+              </div>
+              <h3>Data Science &amp; ML</h3>
+              <p>Predictive models, business dashboards and recommendation systems that turn data into decisions.</p>
+              <span class="focus__metric">85%+ model accuracy</span>
+            </article>
+            <article class="focus__card" data-reveal style="--d:.08s" data-tilt data-tilt-max="4">
+              <span class="focus__index">02</span>
+              <div class="focus__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-4 3 4 3m8-6 4 3-4 3M14 5l-4 14"/></svg>
+              </div>
+              <h3>Full-Stack Web</h3>
+              <p>React front ends with Node.js APIs on MongoDB, MySQL and SQL — shipped to production on Vercel.</p>
+              <span class="focus__metric">5+ products shipped</span>
+            </article>
+            <article class="focus__card" data-reveal style="--d:.16s" data-tilt data-tilt-max="4">
+              <span class="focus__index">03</span>
+              <div class="focus__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M8 21h8M12 18v3M7 8h10"/></svg>
+              </div>
+              <h3>Product &amp; UI</h3>
+              <p>Responsive, accessible interfaces with motion that supports the content instead of distracting from it.</p>
+              <span class="focus__metric">Mobile-first by default</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="stats" data-reveal>
+          <div class="stat">
+            <span class="stat__value"><b data-count="8.66" data-decimals="2">8.66</b></span>
+            <span class="stat__label">CGPA · B.Tech CSE</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value"><b data-count="5">5</b><sup>+</sup></span>
+            <span class="stat__label">Projects shipped</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value"><b data-count="2">2</b></span>
+            <span class="stat__label">Internships completed</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value"><b data-count="85">85</b><sup>%+</sup></span>
+            <span class="stat__label">ML model accuracy</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value"><b data-count="150">150</b><sup>+</sup></span>
+            <span class="stat__label">DSA problems solved</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section section--alt" id="work" aria-labelledby="workTitle">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal><span>02</span> Selected work</p>
+          <div class="section-head__row">
+            <h2 class="section-title" id="workTitle" data-reveal>Products, platforms &amp; <em>experiments</em>.</h2>
+            <p class="section-sub" data-reveal style="--d:.08s">
+              Five live builds spanning assessments, recommendations, games, food and furniture.
+              Every one of them designed, built and deployed by me.
+            </p>
+          </div>
+        </header>
+
+        <div class="filters" data-reveal role="group" aria-label="Filter projects">
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All <span>05</span></button>
+          <button class="filter" type="button" data-filter="fullstack" aria-pressed="false">Full-stack <span>02</span></button>
+          <button class="filter" type="button" data-filter="ml" aria-pressed="false">Machine learning <span>01</span></button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false">Websites <span>02</span></button>
+        </div>
+
+        <div class="work-grid" id="workGrid">
+          <!-- 01 KKM Classroom -->
+          <article class="project project--feature" data-cats="fullstack" data-reveal>
+            <div class="shot" data-carousel role="group" aria-roledescription="carousel" aria-label="KKM Classroom screenshots">
+              <div class="shot__chrome" aria-hidden="true">
+                <span class="shot__dots"><i></i><i></i><i></i></span>
+                <span class="shot__url">kkmonlineassesmenttest.vercel.app</span>
+                <span class="shot__lock">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                </span>
+              </div>
+              <div class="shot__viewport">
+                <div class="shot__track">
+                  <img src="assets/projects/classroom-1-home.webp" alt="KKM Classroom home page" width="1200" height="600" loading="lazy" decoding="async" draggable="false" />
+                  <img src="assets/projects/classroom-2-exam.webp" alt="Secure timed exam with question palette" width="1200" height="600" loading="lazy" decoding="async" draggable="false" />
+                  <img src="assets/projects/classroom-3-instructions.webp" alt="Exam instructions and rules screen" width="1200" height="600" loading="lazy" decoding="async" draggable="false" />
+                  <img src="assets/projects/classroom-4-analysis.webp" alt="Result analysis dashboard with charts" width="1200" height="600" loading="lazy" decoding="async" draggable="false" />
+                  <img src="assets/projects/classroom-5-typing.webp" alt="Typing practice with speed and accuracy" width="1200" height="600" loading="lazy" decoding="async" draggable="false" />
+                  <img src="assets/projects/classroom-6-teacher.webp" alt="Teacher workspace listing exams" width="1200" height="600" loading="lazy" decoding="async" draggable="false" />
+                  <img src="assets/projects/classroom-7-signup.webp" alt="Student and teacher sign-up form" width="1200" height="600" loading="lazy" decoding="async" draggable="false" />
+                </div>
+              </div>
+              <button class="shot__nav shot__nav--prev" type="button" aria-label="Previous screenshot">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button class="shot__nav shot__nav--next" type="button" aria-label="Next screenshot">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+              </button>
+              <div class="shot__dots-nav" role="group" aria-label="Choose screenshot"></div>
+            </div>
+
+            <div class="project__body">
+              <p class="project__meta"><span>01</span> Full-stack platform <em>· 2026</em></p>
+              <h3>KKM Classroom — Online Assessment Platform</h3>
+              <p class="project__desc">
+                A full-stack assessment platform for students and teachers: secure timed exams,
+                instant scoring, result analytics and a teacher workspace to author and manage tests.
+              </p>
+              <ul class="project__points">
+                <li>Architected for 50+ concurrent test takers with automated scoring and instant results.</li>
+                <li>Engineered 8+ reusable React components and REST APIs, cutting submission processing time by 30%.</li>
+                <li>Responsive across mobile, tablet and desktop with a dedicated teacher dashboard.</li>
+              </ul>
+              <ul class="tags">
+                <li>React</li><li>Node.js</li><li>MongoDB</li><li>REST APIs</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--primary btn--sm" href="https://kkmonlineassesmenttest.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  Live demo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4 10 14"/><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg>
+                </a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/KeshavMishra45/KkmOnlineAssesmentTest" target="_blank" rel="noopener noreferrer">Source code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 KKMANIME -->
+          <article class="project" data-cats="ml" data-reveal style="--d:.06s">
+            <div class="shot" data-carousel role="group" aria-roledescription="carousel" aria-label="KKMANIME screenshots">
+              <div class="shot__chrome" aria-hidden="true">
+                <span class="shot__dots"><i></i><i></i><i></i></span>
+                <span class="shot__url">kkmanimerecommendationssystem.vercel.app</span>
+                <span class="shot__lock">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                </span>
+              </div>
+              <div class="shot__viewport">
+                <div class="shot__track">
+                  <img src="assets/projects/anime-1-hero.webp" alt="KKMANIME home page with recommendation search" width="1200" height="600" loading="lazy" decoding="async" draggable="false" />
+                  <img src="assets/projects/anime-2-browse.webp" alt="Anime catalogue grouped by genre" width="1200" height="600" loading="lazy" decoding="async" draggable="false" />
+                  <img src="assets/projects/anime-3-recommend.webp" alt="Personalised recommendations with match percentages" width="1200" height="600" loading="lazy" decoding="async" draggable="false" />
+                  <img src="assets/projects/anime-4-details.webp" alt="Title details with genres and main character" width="1200" height="600" loading="lazy" decoding="async" draggable="false" />
+                </div>
+              </div>
+              <button class="shot__nav shot__nav--prev" type="button" aria-label="Previous screenshot">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button class="shot__nav shot__nav--next" type="button" aria-label="Next screenshot">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+              </button>
+              <div class="shot__dots-nav" role="group" aria-label="Choose screenshot"></div>
+            </div>
+            <div class="project__body">
+              <p class="project__meta"><span>02</span> Machine learning <em>· 2025</em></p>
+              <h3>KKMANIME — Anime Recommendation System</h3>
+              <p class="project__desc">
+                A filtering-based recommendation engine trained on 1,000+ anime records, exposed
+                through a fast React catalogue with match scores, genres and title details.
+              </p>
+              <ul class="project__points">
+                <li>Python and SQL pipeline for data processing and storage.</li>
+                <li>Model integrated with a React UI, improving recommendation accuracy by 40%.</li>
+                <li>Tuned queries and indexing to cut retrieval time by 25%.</li>
+              </ul>
+              <ul class="tags">
+                <li>Python</li><li>React</li><li>PHP</li><li>SQL</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--primary btn--sm" href="https://kkmanimerecommendationssystem.vercel.app/anime" target="_blank" rel="noopener noreferrer">
+                  Live demo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4 10 14"/><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg>
+                </a>
+                <a class="btn btn--ghost btn--sm" href="https://github.com/KeshavMishra45/AnimeRecommendationsSystem" target="_blank" rel="noopener noreferrer">Source code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 KKM Games -->
+          <article class="project" data-cats="fullstack" data-reveal style="--d:.1s">
+            <div class="shot" data-carousel role="group" aria-roledescription="carousel" aria-label="KKM Games screenshots">
+              <div class="shot__chrome" aria-hidden="true">
+                <span class="shot__dots"><i></i><i></i><i></i></span>
+                <span class="shot__url">kkmclub.vercel.app</span>
+                <span class="shot__lock">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                </span>
+              </div>
+              <div class="shot__viewport">
+                <div class="shot__track">
+                  <img src="assets/projects/club.webp" alt="KKM Games home page" width="1280" height="720" loading="lazy" decoding="async" draggable="false" />
+                  <img src="assets/projects/club-1.webp" alt="KKM Games platform screenshot" width="1280" height="615" loading="lazy" decoding="async" draggable="false" />
+                  <img src="assets/projects/club-2.webp" alt="KKM Games games and profile screenshot" width="1280" height="622" loading="lazy" decoding="async" draggable="false" />
+                </div>
+              </div>
+              <button class="shot__nav shot__nav--prev" type="button" aria-label="Previous screenshot">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button class="shot__nav shot__nav--next" type="button" aria-label="Next screenshot">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+              </button>
+              <div class="shot__dots-nav" role="group" aria-label="Choose screenshot"></div>
+            </div>
+            <div class="project__body">
+              <p class="project__meta"><span>03</span> Gaming platform <em>· 2026</em></p>
+              <h3>KKM Games — Play, compete, climb</h3>
+              <p class="project__desc">
+                A full games platform with player accounts, daily challenges, leaderboards and an
+                installable PWA shell around a growing library of playable games.
+              </p>
+              <ul class="project__points">
+                <li>Profiles, points, avatar and level progression with persistent records.</li>
+                <li>Multiple custom game engines — Pac-Man, memory, 2048, sliding puzzle and more.</li>
+                <li>Mobile-first, installable and built to feel like a native app.</li>
+              </ul>
+              <ul class="tags">
+                <li>JavaScript</li><li>Node.js</li><li>MongoDB</li><li>PWA</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--primary btn--sm" href="https://kkmclub.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  Live demo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4 10 14"/><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 KKM's Kitchen -->
+          <article class="project" data-cats="web" data-reveal style="--d:.06s">
+            <div class="shot" data-carousel role="group" aria-roledescription="carousel" aria-label="KKM's Kitchen screenshot">
+              <div class="shot__chrome" aria-hidden="true">
+                <span class="shot__dots"><i></i><i></i><i></i></span>
+                <span class="shot__url">kkmkitchen.vercel.app</span>
+                <span class="shot__lock">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                </span>
+              </div>
+              <div class="shot__viewport">
+                <div class="shot__track">
+                  <img src="assets/projects/kitchen.webp" alt="KKM's Kitchen home page with hero dishes" width="1280" height="720" loading="lazy" decoding="async" draggable="false" />
+                </div>
+              </div>
+            </div>
+            <div class="project__body">
+              <p class="project__meta"><span>04</span> Food ordering <em>· 2026</em></p>
+              <h3>KKM's Kitchen — Private kitchen, Deoghar</h3>
+              <p class="project__desc">
+                A private-kitchen ordering experience with a searchable menu, accounts, saved
+                addresses and a WhatsApp-first checkout for a local kitchen.
+              </p>
+              <ul class="project__points">
+                <li>Category search and filtering built for a fast mobile menu.</li>
+                <li>Account-aware cart, saved delivery address and order history.</li>
+                <li>Admin-friendly order flow that confirms every request before cooking.</li>
+              </ul>
+              <ul class="tags">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>MongoDB</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--primary btn--sm" href="https://kkmkitchen.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  Live demo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4 10 14"/><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 Nityanand Furnitures -->
+          <article class="project" data-cats="web" data-reveal style="--d:.1s">
+            <div class="shot" data-carousel role="group" aria-roledescription="carousel" aria-label="Nityanand Furnitures screenshot">
+              <div class="shot__chrome" aria-hidden="true">
+                <span class="shot__dots"><i></i><i></i><i></i></span>
+                <span class="shot__url">nityanand-furnitures-frontend.vercel.app</span>
+                <span class="shot__lock">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                </span>
+              </div>
+              <div class="shot__viewport">
+                <div class="shot__track">
+                  <img src="assets/projects/furniture.webp" alt="Nityanand Furnitures showroom home page" width="1280" height="720" loading="lazy" decoding="async" draggable="false" />
+                </div>
+              </div>
+            </div>
+            <div class="project__body">
+              <p class="project__meta"><span>05</span> Showroom website <em>· 2026</em></p>
+              <h3>Nityanand Furnitures — Bilingual showroom</h3>
+              <p class="project__desc">
+                A furniture showroom catalogue for Deoghar with a full Hindi/English experience,
+                saved selections, delivery details and a WhatsApp enquiry flow.
+              </p>
+              <ul class="project__points">
+                <li>English ↔ हिंदी toggle with i18n across the storefront and forms.</li>
+                <li>Collection search, saved selection and customer address book.</li>
+                <li>Showroom admin panel for stock and enquiry management.</li>
+              </ul>
+              <ul class="tags">
+                <li>JavaScript</li><li>Node.js</li><li>MongoDB</li><li>i18n</li>
+              </ul>
+              <div class="project__links">
+                <a class="btn btn--primary btn--sm" href="https://nityanand-furnitures-frontend.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  Live demo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4 10 14"/><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="work-note" data-reveal>
+          More experiments live on
+          <a href="https://github.com/KeshavMishra45" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience" aria-labelledby="experienceTitle">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal><span>03</span> Experience</p>
+          <div class="section-head__row">
+            <h2 class="section-title" id="experienceTitle" data-reveal>Where I've <em>grown</em>.</h2>
+            <p class="section-sub" data-reveal style="--d:.08s">
+              Two internships, real datasets and production code — learning by shipping.
+            </p>
+          </div>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item" data-reveal>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <div class="timeline__top">
+                <div>
+                  <p class="timeline__period">May 2025 — Jul 2025</p>
+                  <h3>Data Science Trainee</h3>
+                  <p class="timeline__org">Internshala · Remote</p>
+                </div>
+                <span class="timeline__num">01</span>
+              </div>
+              <ul class="timeline__list">
+                <li>Built and evaluated 3+ machine learning models on datasets of 5,000+ records, achieving 85%+ accuracy.</li>
+                <li>Designed 10+ business intelligence dashboards, reducing manual reporting effort by 50%.</li>
+              </ul>
+              <ul class="tags">
+                <li>Python</li><li>Machine Learning</li><li>Data Analysis</li><li>Data Visualisation</li>
+              </ul>
+              <div class="timeline__metrics">
+                <span><b>85%+</b> model accuracy</span>
+                <span><b>−50%</b> manual reporting</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline__item" data-reveal style="--d:.08s">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <div class="timeline__top">
+                <div>
+                  <p class="timeline__period">Jun 2024 — Jul 2024</p>
+                  <h3>Web Developer Intern</h3>
+                  <p class="timeline__org">Acmegrade · Remote</p>
+                </div>
+                <span class="timeline__num">02</span>
+              </div>
+              <ul class="timeline__list">
+                <li>Developed 10+ mobile-responsive pages and 12 interactive UI components, reducing bounce rate by 30%.</li>
+                <li>Optimised the MongoDB schema for 3,000+ records, improving query response time by 40%.</li>
+              </ul>
+              <ul class="tags">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>MongoDB</li>
+              </ul>
+              <div class="timeline__metrics">
+                <span><b>−30%</b> bounce rate</span>
+                <span><b>−40%</b> query time</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <div class="experience__cta" data-reveal>
+          <p><span class="dot"></span> Open to full-time roles in a professional organisation.</p>
+          <a class="btn btn--ghost btn--sm" href="#contact">Get in touch
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--alt" id="skills" aria-labelledby="skillsTitle">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal><span>04</span> Toolkit</p>
+          <div class="section-head__row">
+            <h2 class="section-title" id="skillsTitle" data-reveal>Tools I <em>reach</em> for.</h2>
+            <p class="section-sub" data-reveal style="--d:.08s">
+              A practical stack for building data products and web apps end to end.
+            </p>
+          </div>
+        </header>
+
+        <div class="skills">
+          <div class="skills__grid">
+            <article class="skill-card skill-card--wide" data-reveal data-tilt data-tilt-max="3">
+              <div class="skill-card__head">
+                <span class="skill-card__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-4 3 4 3m8-6 4 3-4 3M14 5l-4 14"/></svg>
+                </span>
+                <h3>Languages</h3>
+              </div>
+              <ul class="pills">
+                <li>Python</li><li>Java</li><li>JavaScript</li><li>PHP</li><li>SQL</li>
+              </ul>
+              <p class="skill-card__note">Comfortable reading and writing production code — from scripts to APIs.</p>
+            </article>
+
+            <article class="skill-card" data-reveal style="--d:.06s" data-tilt data-tilt-max="3">
+              <div class="skill-card__head">
+                <span class="skill-card__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M4.9 4.9l2.1 2.1m10 10 2.1 2.1m0-14.2-2.1 2.1m-10 10-2.1 2.1"/></svg>
+                </span>
+                <h3>Frontend</h3>
+              </div>
+              <ul class="pills">
+                <li>React</li><li>HTML</li><li>CSS</li><li>Responsive UI</li><li>Motion</li>
+              </ul>
+            </article>
+
+            <article class="skill-card" data-reveal style="--d:.12s" data-tilt data-tilt-max="3">
+              <div class="skill-card__head">
+                <span class="skill-card__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3v-6"/><path d="M4.5 11.5v6c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3v-6"/></svg>
+                </span>
+                <h3>Backend &amp; Data</h3>
+              </div>
+              <ul class="pills">
+                <li>Node.js</li><li>MongoDB</li><li>MySQL</li><li>REST APIs</li><li>Schema design</li>
+              </ul>
+            </article>
+
+            <article class="skill-card" data-reveal style="--d:.06s" data-tilt data-tilt-max="3">
+              <div class="skill-card__head">
+                <span class="skill-card__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4m0 10v4M3 12h4m10 0h4"/><circle cx="12" cy="12" r="5"/></svg>
+                </span>
+                <h3>Data &amp; ML</h3>
+              </div>
+              <ul class="pills">
+                <li>Machine Learning</li><li>Data Analysis</li><li>Visualisation</li><li>Dashboards</li><li>Recommendation systems</li>
+              </ul>
+            </article>
+
+            <article class="skill-card" data-reveal style="--d:.12s" data-tilt data-tilt-max="3">
+              <div class="skill-card__head">
+                <span class="skill-card__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5a4 4 0 0 0-5.2 5.2L4 16v4h4l5.3-5.3a4 4 0 0 0 5.2-5.2l-2.4 2.4-3-3 2.4-2.4Z"/></svg>
+                </span>
+                <h3>Tools</h3>
+              </div>
+              <ul class="pills">
+                <li>Git</li><li>GitHub</li><li>Vercel</li><li>Docker</li><li>VS Code</li>
+              </ul>
+            </article>
+          </div>
+
+          <aside class="skills__visual" data-reveal aria-hidden="true">
+            <div class="orbit">
+              <div class="orbit__ring orbit__ring--1">
+                <span class="orbit__item" style="--brand: #3776AB" title="Python"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-python"></use></svg></span>
+                <span class="orbit__item" style="--brand: #61DAFB" title="React"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-react"></use></svg></span>
+                <span class="orbit__item" style="--brand: #00A9CE" title="MySQL"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-mysql"></use></svg></span>
+                <span class="orbit__item" style="--brand: #68A063" title="Node.js"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-node"></use></svg></span>
+              </div>
+              <div class="orbit__ring orbit__ring--2">
+                <span class="orbit__item" style="--brand: #F7DF1E" title="JavaScript"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-js"></use></svg></span>
+                <span class="orbit__item" style="--brand: #47A248" title="MongoDB"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-mongo"></use></svg></span>
+                <span class="orbit__item" style="--brand: #F89820" title="Java"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-java"></use></svg></span>
+                <span class="orbit__item" style="--brand: #8892D6" title="PHP"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-php"></use></svg></span>
+              </div>
+              <div class="orbit__ring orbit__ring--3">
+                <span class="orbit__item" style="--brand: #F05032" title="Git"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-git"></use></svg></span>
+                <span class="orbit__item" style="--brand: #E34F26" title="HTML5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-html"></use></svg></span>
+                <span class="orbit__item" style="--brand: #2965F1" title="CSS3"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ti-css"></use></svg></span>
+              </div>
+              <div class="orbit__core">KM<span>.</span></div>
+            </div>
+            <p class="orbit__caption">A stack that goes from dataset to deployment.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREDENTIALS -->
+    <section class="section" id="credentials" aria-labelledby="credentialsTitle">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal><span>05</span> Credentials</p>
+          <div class="section-head__row">
+            <h2 class="section-title" id="credentialsTitle" data-reveal>Proof of <em>work</em>.</h2>
+            <p class="section-sub" data-reveal style="--d:.08s">
+              Certifications, education and the small wins that keep me improving.
+            </p>
+          </div>
+        </header>
+
+        <div class="credentials">
+          <div class="credentials__col">
+            <h3 class="subhead" data-reveal>Certifications</h3>
+            <ul class="certs">
+              <li class="cert" data-reveal>
+                <span class="cert__badge">HR</span>
+                <div>
+                  <h4>Frontend Developer (React)</h4>
+                  <p>HackerRank · Oct 2026</p>
+                </div>
+                <span class="cert__year">2026</span>
+              </li>
+              <li class="cert" data-reveal style="--d:.06s">
+                <span class="cert__badge cert__badge--blue">IBM</span>
+                <div>
+                  <h4>Web Development Fundamentals</h4>
+                  <p>IBM · Oct 2026</p>
+                </div>
+                <span class="cert__year">2026</span>
+              </li>
+              <li class="cert" data-reveal style="--d:.12s">
+                <span class="cert__badge cert__badge--pink">HR</span>
+                <div>
+                  <h4>Software Development</h4>
+                  <p>HackerRank · Dec 2025</p>
+                </div>
+                <span class="cert__year">2025</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="credentials__col">
+            <h3 class="subhead" data-reveal>Achievements</h3>
+            <div class="achievements">
+              <div class="achievement" data-reveal>
+                <strong>150+</strong>
+                <span>DSA problems solved on LeetCode &amp; GeeksforGeeks</span>
+              </div>
+              <div class="achievement" data-reveal style="--d:.06s">
+                <strong>01</strong>
+                <span>Time College Topper at Code 360</span>
+              </div>
+              <div class="achievement" data-reveal style="--d:.12s">
+                <strong>85%+</strong>
+                <span>Accuracy across evaluated machine learning models</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subhead subhead--mt" data-reveal>Education</h3>
+        <div class="edu">
+          <article class="edu__card" data-reveal>
+            <span class="edu__tag">2023 — present</span>
+            <h4>B.Tech · Computer Science &amp; Engineering</h4>
+            <p>Gandhi Engineering College</p>
+            <span class="edu__score">CGPA <b>8.66</b> / 10</span>
+          </article>
+          <article class="edu__card" data-reveal style="--d:.06s">
+            <span class="edu__tag">2023</span>
+            <h4>Class XII · Senior Secondary</h4>
+            <p>DAV Public School, Bhandarkola</p>
+            <span class="edu__score"><b>76%</b></span>
+          </article>
+          <article class="edu__card" data-reveal style="--d:.12s">
+            <span class="edu__tag">2021</span>
+            <h4>Class X · Secondary</h4>
+            <p>DAV Public School, Bhandarkola</p>
+            <span class="edu__score"><b>80%</b></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--alt contact" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="contact__head">
+          <p class="eyebrow" data-reveal><span>06</span> Contact</p>
+          <h2 class="contact__title" id="contactTitle" data-reveal>
+            Let's build something<br /><em>great</em> together.
+          </h2>
+          <p class="contact__sub" data-reveal style="--d:.08s">
+            Have a role or a project in mind? I'd love to hear about it.
+            The fastest way to reach me is email — or use the form.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__info" data-reveal>
+            <div class="contact__status">
+              <span class="pulse"></span>
+              Open to full-time opportunities
+            </div>
+
+            <button class="contact__email" id="copyEmail" type="button" data-email="keshavmishradeoghar2021@gmail.com">
+              <span class="contact__email-label">Email me at</span>
+              <span class="contact__email-value">keshavmishradeoghar2021<wbr />@gmail.com</span>
+              <span class="contact__email-copy">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </span>
+            </button>
+
+            <ul class="contact__details">
+              <li>
+                <span>Phone</span>
+                <a href="tel:+917209445949">+91 72094 45949</a>
+              </li>
+              <li>
+                <span>Location</span>
+                <p>Bhubaneswar, India · open to remote</p>
+              </li>
+              <li>
+                <span>Socials</span>
+                <div class="contact__socials">
+                  <a href="https://www.linkedin.com/in/keshav-mishra-003666340" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                  <a href="https://github.com/KeshavMishra45" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <a href="https://www.instagram.com/keshav_mishra_10" target="_blank" rel="noopener noreferrer">Instagram</a>
+                </div>
+              </li>
+            </ul>
+
+            <a class="contact__resume" href="assets/Keshav_Mishra_Resume.pdf" download>
+              <span>
+                <strong>Resume</strong>
+                <small>PDF</small>
+              </span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+            </a>
+          </div>
+
+          <form class="contact__form" id="contactForm" data-reveal style="--d:.1s" novalidate>
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Ada Lovelace" required />
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required />
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" placeholder="Full-time role · Project · Hello" />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me a little about what you're building..." required></textarea>
+            </div>
+            <p class="contact__form-error" id="formError" role="alert" hidden></p>
+            <button class="btn btn--primary contact__submit" type="submit">
+              Send message
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4Z"/></svg>
+            </button>
+            <p class="contact__note">This opens your email app with the message pre-filled.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <a class="brand brand--footer" href="#top" aria-label="Back to top">
+          <span class="brand__mark">KM</span>
+          <span class="brand__text">
+            <strong>Keshav Mishra</strong>
+            <small>Data &amp; Full-Stack Developer</small>
+          </span>
+        </a>
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer__socials">
+          <a href="https://www.linkedin.com/in/keshav-mishra-003666340" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S.02 4.88.02 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.3 8.34h4.4V24H.3V8.34Zm8.12 0h4.22v2.13h.06c.59-1.1 2.02-2.26 4.12-2.26 4.4 0 5.2 2.9 5.2 6.67V24h-4.4v-7.66c0-1.83-.04-4.19-2.56-4.19-2.55 0-2.94 1.99-2.94 4.05V24H8.42V8.34Z"/></svg>
+          </a>
+          <a href="https://github.com/KeshavMishra45" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.9 5.33.9 11.6c0 4.9 3.17 9.06 7.57 10.53.55.1.75-.24.75-.53 0-.26-.01-1.12-.02-2.03-3.08.67-3.73-1.32-3.73-1.32-.5-1.28-1.22-1.63-1.22-1.63-.99-.68.08-.66.08-.66 1.1.08 1.68 1.14 1.68 1.14.97 1.66 2.55 1.18 3.18.9.1-.7.38-1.18.68-1.45-2.46-.28-5.04-1.23-5.04-5.49 0-1.21.43-2.2 1.14-2.98-.12-.28-.5-1.4.11-2.92 0 0 .95-.3 3.12 1.14a10.7 10.7 0 0 1 5.68 0c2.17-1.44 3.12-1.14 3.12-1.14.61 1.52.24 2.64.12 2.92.71.78 1.13 1.77 1.13 2.98 0 4.28-2.59 5.2-5.06 5.47.39.34.73 1.02.73 2.06 0 1.49-.01 2.69-.01 3.06 0 .29.2.64.76.53a10.74 10.74 0 0 0 7.56-10.52C23.1 5.33 18.27.5 12 .5Z"/></svg>
+          </a>
+          <a href="mailto:keshavmishradeoghar2021@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> Keshav Mishra. Built from scratch with HTML, CSS &amp; JavaScript.</p>
+        <a class="footer__top-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
